@@ -24,6 +24,7 @@ Key facts:
 - [Agentic AI Builds](https://iternal.co.uk/agentic-ai-builds): End-to-end design and delivery of production agentic systems, including multi-step autonomous workflows, retrieval (RAG) systems on proprietary knowledge, and public-sector and regulated deployments. This is Iternal's most requested service.
 - [AI Strategy & Advisory](https://iternal.co.uk/ai-strategy-advisory): Starts with an AEO (answer engine optimisation) audit of how AI assistants and AI search see the organisation, with a scored report and ranked fixes. Then board-level AI strategy and due diligence, AI governance and compliance frameworks, architecture reviews, vendor and model selection, organisation-wide capability building, and fractional Chief AI Officer engagements or ongoing retainers.
 - [Websites](https://iternal.co.uk/websites): Not every project needs a platform. Sometimes you need a really good website, designed, built and live in weeks.
+- [Forward Deployed Engineers](https://iternal.co.uk/forward-deployed-engineers): Senior Iternal engineers embedded in a client's team, working inside its systems and security boundary to build and ship agentic AI alongside its own people, then handing over so the team owns the result.
 - [AI Augmentation](https://iternal.co.uk/ai-augmentation): Embeds Iternal's augmented delivery model inside a client's team: internal agent deployment, team workflow automation, AI toolchain setup and ongoing support.
 
 ## Work

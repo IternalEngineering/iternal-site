@@ -11,7 +11,31 @@ Last deploy: **29 Oct 2026 (afternoon), larger top bar, contact bot check, no pr
 
 ## Waiting to deploy (in the repo, not yet on iternal.co.uk)
 
-Nothing waiting.
+### 17 Dec 2026, Forward Deployed Engineers
+
+#### Whole site
+- **A new service, Forward Deployed Engineers** (board requirement, Dec 2026): senior Iternal
+  engineers embedded in a client's team, building and shipping agentic AI inside the client's own
+  environment.
+
+#### Home
+- **A seventh "Ways to work with Iternal" row**, Forward Deployed Engineers, between AI Strategy &
+  Advisory and AI Augmentation, linking to the new page.
+
+#### Services
+- **A Forward Deployed Engineers card**, tagged "Embedded Delivery", sits beside AI Augmentation:
+  the two share a row above Websites (on phones they stack as before).
+
+#### Forward Deployed Engineers (new page, /forward-deployed-engineers)
+- What a forward deployed engineer does, what the engagement includes, when it is a good fit, how
+  it runs, two case studies built inside clients' environments, and the usual call to action.
+
+#### Contact
+- **"Forward Deployed Engineers" is a choice** under "What kind of engagement?", pre-selected when
+  you arrive from the new page.
+
+#### Search engines and AI assistants
+- The new page is in the sitemap (with fresh dates for Home, Services and Contact) and in llms.txt.
 
 ---
 

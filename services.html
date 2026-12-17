@@ -208,8 +208,9 @@ section { padding:min(64px, 7vh) 0; border-bottom:1px solid var(--border); }
 .tier-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); }
 .tier-grid.two { grid-template-columns:repeat(4,1fr); }
 .tier-wide { grid-column:1 / -1; }
+.tier-half { grid-column:span 2; }
 @media (max-width:1199px) { .tier-grid.two { grid-template-columns:repeat(2,1fr); } }
-@media (max-width:768px) { .tier-grid.two { grid-template-columns:1fr; } }
+@media (max-width:768px) { .tier-grid.two { grid-template-columns:1fr; } .tier-half { grid-column:1 / -1; } }
 .tier-price { font-size:13px; font-weight:700; color:var(--tan-ink); margin:-4px 0 16px; letter-spacing:.02em; }
 [hidden] { display:none !important; }
 .engage-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--border); border:1px solid var(--border); margin-top:48px; }
@@ -872,7 +873,15 @@ html { overflow-x:clip; }
       </div>
 
 
-      <div class="tier tier-wide" id="augmentation">
+      <div class="tier tier-half" id="forward-deployed">
+        <div class="tier-accent"></div>
+        <span class="tier-tag">Embedded Delivery</span>
+        <h3 class="tier-name">Forward Deployed Engineers</h3>
+        <p class="tier-desc">Senior Iternal engineers embedded in your team, building and shipping agentic AI inside your own environment.</p>
+        <a href="/forward-deployed-engineers" class="tier-cta">Learn more <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M2.5 7h9M8 3.5l3.5 3.5L8 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <div class="tier tier-half" id="augmentation">
         <div class="tier-accent"></div>
         <h3 class="tier-name">AI Augmentation</h3>
         <p class="tier-desc">Embed Iternal's augmented delivery model inside your team.</p>
