@@ -5,13 +5,19 @@ October 2026 design pass to now. Newest first within each part. Every visible ch
 a line here in the same commit; when a deploy goes out, its lines move from "Waiting" to
 "Live" under that date. The commit is in brackets for anyone who wants the detail.
 
-Last deploy: **29 Oct 2026 (afternoon), larger top bar, contact bot check, no prices** (main 0af7f3f; pushing to main deploys the site automatically). Local copy: `http://localhost:8734`.
+Last deploy: **17 Dec 2026, Forward Deployed Engineers** (main eca586b; pushing to main deploys the site automatically). Local copy: `http://localhost:8734`.
 
 ---
 
 ## Waiting to deploy (in the repo, not yet on iternal.co.uk)
 
-### 17 Dec 2026, Forward Deployed Engineers
+Nothing waiting.
+
+---
+
+## Live
+
+### 17 Dec 2026, Forward Deployed Engineers (main eca586b)
 
 #### Whole site
 - **A new service, Forward Deployed Engineers** (board requirement, Dec 2026): senior Iternal
@@ -36,10 +42,6 @@ Last deploy: **29 Oct 2026 (afternoon), larger top bar, contact bot check, no pr
 
 #### Search engines and AI assistants
 - The new page is in the sitemap (with fresh dates for Home, Services and Contact) and in llms.txt.
-
----
-
-## Live
 
 ### 29 Oct 2026 (afternoon), larger top bar, contact bot check, no prices (main 0af7f3f)
 
